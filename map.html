@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Terrain Map | GeoTerrainMH</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="map.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="protected-page">
+
+    <!-- Top Header -->
+    <div class="map-header">
+        <div class="map-title">
+            <i class="fa-solid fa-mountain-sun"></i>
+            GeoTerrainMH
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="districtSearch" placeholder="Search district e.g. Pune">
+            <button onclick="searchDistrict()">
+                <i class="fa-solid fa-search"></i>
+            </button>
+        </div>
+
+        <div class="view-box">
+            <select id="mapViewSelect" onchange="changeMapView()">
+                <option value="change">Change View</option>
+                <option value="2014">2014 View</option>
+                <option value="2024">2024 View</option>
+                <option value="2034">2034 ML Prediction</option>
+            </select>
+        </div>
+
+        <button class="compare-btn" onclick="openComparePanel()">
+            <i class="fa-solid fa-code-compare"></i>
+            Compare
+        </button>
+
+        <button class="dashboard-btn" onclick="openDashboardPanel()">
+            <i class="fa-solid fa-chart-column"></i>
+            Dashboard
+        </button>
+
+        <button class="reset-btn" onclick="resetMapView()">
+            <i class="fa-solid fa-rotate-left"></i>
+            Reset
+        </button>
+
+        <a href="index.html" class="home-btn">
+            <i class="fa-solid fa-house"></i>
+            Home
+        </a>
+    </div>
+
+    <!-- Map -->
+    <div id="map"></div>
+
+    <!-- District Information Panel -->
+    <div class="info-panel" id="infoPanel">
+        <h2>Terrain Change Information</h2>
+        <p>
+            Search or click on a district to view terrain change information.
+        </p>
+    </div>
+
+    <!-- Compare Districts Panel -->
+    <div class="compare-panel" id="comparePanel">
+        <button class="close-compare" onclick="closeComparePanel()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>Compare Two Districts</h2>
+
+        <div class="compare-inputs">
+            <select id="districtOne">
+                <option value="">Select First District</option>
+            </select>
+
+            <select id="districtTwo">
+                <option value="">Select Second District</option>
+            </select>
+        </div>
+
+        <button class="compare-submit" onclick="compareDistricts()">
+            Compare Districts
+        </button>
+
+        <div id="compareResult"></div>
+    </div>
+
+    <!-- Statistics Dashboard Panel -->
+    <div class="dashboard-panel" id="dashboardPanel">
+        <button class="close-dashboard" onclick="closeDashboardPanel()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>Maharashtra Terrain Dashboard</h2>
+
+        <div class="dashboard-cards" id="dashboardCards">
+            <!-- Dashboard cards will be added using JavaScript -->
+        </div>
+
+        <div class="dashboard-chart-box">
+            <canvas id="dashboardChart"></canvas>
+        </div>
+    </div>
+
+    <!-- Legend -->
+    <div class="legend" id="legendBox">
+        <h4>Change View</h4>
+        <div><span class="low"></span> Low Change</div>
+        <div><span class="medium"></span> Medium Change</div>
+        <div><span class="high"></span> High Change</div>
+        <div><span class="very-high"></span> Very High Change</div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- PDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- Terrain Data -->
+    <script src="data/terrain_change_data.js"></script>
+
+    <!-- ML Prediction Data -->
+    <script src="data/terrain_prediction_2034.js"></script>
+
+    <!-- Authentication -->
+    <script src="auth.js"></script>
+
+    <!-- Main Map Script -->
+    <script src="map.js"></script>
+
+</body>
+</html>

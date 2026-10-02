@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GeoTerrainMH | Maharashtra Terrain Change Analysis</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-mountain-sun"></i>
+                GeoTerrainMH
+            </div>
+
+            <ul class="nav-links" id="authMenu">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="map.html">Terrain Map</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="login.html">Login</a></li>
+    <li><a href="register.html">Sign Up</a></li>
+</ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tagline">GIS-Based Terrain Change Analysis</span>
+
+            <h1>GeoTerrainMH</h1>
+
+            <h2>Visualizing Maharashtra’s Terrain Change from 2014 to 2024</h2>
+
+            <p>
+                GeoTerrainMH is an interactive GIS-based web application that helps users
+                explore district-wise terrain and land-use changes across Maharashtra.
+                The system shows forest change, urban growth, agricultural land variation,
+                barren land change, comparison charts, and downloadable reports.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="map.html" class="btn primary-btn">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    Explore Terrain Map
+                </a>
+
+                <a href="#how-it-works" class="btn secondary-btn">
+                    <i class="fa-solid fa-circle-info"></i>
+                    How It Works
+                </a>
+            </div>
+        </div>
+    </section>
+<!-- Quick Stats Section -->
+<section class="quick-stats-section">
+    <div class="quick-stats-container">
+
+        <div class="quick-stat-card">
+            <i class="fa-solid fa-map"></i>
+            <h3>36+</h3>
+            <p>Districts Covered</p>
+        </div>
+
+        <div class="quick-stat-card">
+            <i class="fa-solid fa-layer-group"></i>
+            <h3>4</h3>
+            <p>Terrain Categories</p>
+        </div>
+
+        <div class="quick-stat-card">
+            <i class="fa-solid fa-calendar-days"></i>
+            <h3>2014 - 2024</h3>
+            <p>Analysis Period</p>
+        </div>
+
+        <div class="quick-stat-card">
+            <i class="fa-solid fa-file-pdf"></i>
+            <h3>PDF</h3>
+            <p>Report Generation</p>
+        </div>
+
+    </div>
+</section>
+    <!-- Overview Section -->
+    <section class="overview-section">
+        <div class="section-heading">
+            <h2>Project Overview</h2>
+            <p>
+                A web-based GIS platform for understanding terrain transformation
+                across Maharashtra districts.
+            </p>
+        </div>
+
+        <div class="overview-container">
+            <div class="overview-text">
+                <h3>Why GeoTerrainMH?</h3>
+
+                <p>
+                    Terrain and land-use changes are important indicators of environmental
+                    transformation, urban development, agricultural pressure, and regional
+                    planning needs. GeoTerrainMH provides a simple way to visualize such
+                    changes through an interactive district-level map.
+                </p>
+
+                <p>
+                    The project focuses on Maharashtra and presents district-wise values
+                    for major terrain categories such as forest area, urban or built-up
+                    area, agricultural land, and barren land. Users can search districts,
+                    compare years, generate reports, and analyze terrain change patterns.
+                </p>
+            </div>
+
+            <div class="overview-card">
+                <i class="fa-solid fa-earth-asia"></i>
+                <h3>Maharashtra GIS Focus</h3>
+                <p>
+                    Designed specifically for district-wise terrain analysis of Maharashtra.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="section-heading">
+            <h2>Key Features</h2>
+            <p>Important modules included in the GeoTerrainMH system.</p>
+        </div>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <h3>Interactive GIS Map</h3>
+                <p>
+                    Displays Maharashtra district boundaries using GeoJSON and Leaflet.js.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-magnifying-glass-location"></i>
+                <h3>District Search</h3>
+                <p>
+                    Search any district and automatically zoom to its boundary on the map.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-layer-group"></i>
+                <h3>2014 / 2024 Views</h3>
+                <p>
+                    Switch between 2014 view, 2024 view, and overall change view.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-chart-column"></i>
+                <h3>Charts & Dashboard</h3>
+                <p>
+                    View comparison graphs and Maharashtra-level terrain statistics.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-code-compare"></i>
+                <h3>District Comparison</h3>
+                <p>
+                    Compare two districts using tables, graphs, and change summaries.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-file-pdf"></i>
+                <h3>PDF Reports</h3>
+                <p>
+                    Download clean PDF reports for single districts and comparisons.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Statistics Preview -->
+    <section class="stats-section">
+        <div class="section-heading">
+            <h2>Terrain Analysis Categories</h2>
+            <p>
+                The system studies four major terrain and land-use categories.
+            </p>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-box">
+                <i class="fa-solid fa-tree"></i>
+                <h3>Forest Area</h3>
+                <p>Tracks forest reduction or stability across districts.</p>
+            </div>
+
+            <div class="stat-box">
+                <i class="fa-solid fa-city"></i>
+                <h3>Urban Growth</h3>
+                <p>Shows expansion of built-up and developed areas.</p>
+            </div>
+
+            <div class="stat-box">
+                <i class="fa-solid fa-wheat-awn"></i>
+                <h3>Agriculture Land</h3>
+                <p>Analyzes changes in farming and cultivated land.</p>
+            </div>
+
+            <div class="stat-box">
+                <i class="fa-solid fa-mountain"></i>
+                <h3>Barren Land</h3>
+                <p>Represents dry, unused, or non-cultivable terrain.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-section" id="how-it-works">
+        <div class="section-heading">
+            <h2>How It Works</h2>
+            <p>
+                GeoTerrainMH follows a simple GIS-based workflow.
+            </p>
+        </div>
+
+        <div class="steps-container">
+            <div class="step-card">
+                <span>01</span>
+                <h3>Load District Boundaries</h3>
+                <p>
+                    Maharashtra district boundary data is loaded using GeoJSON.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <span>02</span>
+                <h3>Display Terrain Data</h3>
+                <p>
+                    District-wise terrain values are mapped for 2014 and 2024.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <span>03</span>
+                <h3>Analyze Changes</h3>
+                <p>
+                    The system calculates forest, urban, agriculture, and barren land change.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <span>04</span>
+                <h3>Generate Reports</h3>
+                <p>
+                    Users can download PDF reports with tables and graphs.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <h2>Start Exploring Maharashtra Terrain Changes</h2>
+        <p>
+            Open the interactive map and analyze district-wise terrain transformation.
+        </p>
+
+        <a href="map.html" class="btn primary-btn">
+            Open Terrain Map
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 GeoTerrainMH | GIS-Based Maharashtra Terrain Change Analysis</p>
+    </footer>
+<script src="auth.js"></script>
+</body>
+</html>

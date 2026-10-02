@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | GeoTerrainMH</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-mountain-sun"></i>
+                GeoTerrainMH
+            </div>
+
+            <ul class="nav-links" id="authMenu">
+    <ul class="nav-links" id="authMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="map.html">Terrain Map</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="login.html">Login</a></li>
+    <li><a href="register.html">Sign Up</a></li>
+</ul>
+</ul>
+        </nav>
+    </header>
+
+    <section class="about-section">
+        <div class="about-box">
+            <h1>About GeoTerrainMH</h1>
+
+            <p>
+                GeoTerrainMH is a GIS-based web application developed to visualize
+                terrain and land-use changes across Maharashtra. The main purpose of
+                this project is to provide an interactive map where users can search
+                districts and view how terrain conditions have changed over a period
+                of ten years.
+            </p>
+
+            <p>
+                The project uses geographic district boundary data in GeoJSON format.
+                Leaflet.js is used to display an interactive web map. Each district
+                polygon is clickable and shows terrain-related information such as
+                forest change, urban growth, agricultural land change, barren land,
+                and overall terrain impact.
+            </p>
+
+            <p>
+                This project is useful for understanding environmental changes,
+                urbanization, agricultural changes, and basic GIS-based spatial
+                analysis. It can also be extended in the future by adding satellite
+                imagery, real-time land cover datasets, QGIS-processed layers, and
+                remote sensing-based analysis.
+            </p>
+
+            <h2>Technologies Used</h2>
+
+            <ul class="about-list">
+                <li>HTML for page structure</li>
+                <li>CSS for styling and layout</li>
+                <li>JavaScript for interactive functionality</li>
+                <li>Leaflet.js for GIS map visualization</li>
+                <li>GeoJSON for district boundary data</li>
+                <li>QGIS for preparing and editing spatial data</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 GeoTerrainMH | GIS-Based Maharashtra Terrain Analysis</p>
+    </footer>
+<script src="auth.js"></script>
+</body>
+</html>

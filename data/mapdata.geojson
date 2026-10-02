@@ -1,0 +1,28 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "district": "Pune",
+        "soil_type": "Black",
+        "crop": "Cotton",
+        "fertilizer": "Urea",
+        "nitrogen": 90,
+        "phosphorus": 40,
+        "potassium": 50,
+        "ph": 6.8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [73.4,18.2],
+          [74.2,18.2],
+          [74.2,19.0],
+          [73.4,19.0],
+          [73.4,18.2]
+        ]]
+      }
+    }
+  ]
+}
